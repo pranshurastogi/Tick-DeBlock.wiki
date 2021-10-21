@@ -1,4 +1,4 @@
-**Technologies and tools used - **
+** Technologies and tools used -  **
 
 * Solidity 
 * Javascript
